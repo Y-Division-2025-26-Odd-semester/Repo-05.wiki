@@ -15,9 +15,9 @@
 | 2.Ease of use | 6 | + | datum |+  | 0 |-|
 | 3.Portability |  7| 0 |datum  | + |+  |+ |
 | 4.Cost | 6 |--  | datum |+| + |++  |
-| 5.weight | 8 | -- |datum  | ++ |+  | ++ |
-| Score(+) |  |  |  |  |  |  |
-| Score(-) |  |  |  |  |  |  |
+| 5.weight | 8 | -- |datum  | 0 |0| ++ |
+| Score(+) |  | 1 | 0 |  |  |  |
+| Score(-) |  |5  |  0|  |  |  |
 | Total |  |  |  |  |  |  |
 
 ##  JUSTIFICATION OF THE SCORES GIVEN 
