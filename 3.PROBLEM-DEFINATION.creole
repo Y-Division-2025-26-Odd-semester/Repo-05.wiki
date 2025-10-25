@@ -50,11 +50,11 @@ PREPARE LIST OF DESIGN OBJECTIVES
 |  02     |   The bot should have legs                |
 |   03    |  The bot should be used for entertainment purpose|
 |   04    |    The bot should be both automated and semi automated|
-
+|   05     |  the bot should have camera in it                     |
 
 # Problem Definition Version 1.1:-
-The project aims to make a Rope Walking Bot that can walk and balance on a rope. The bot should look attractive and have legs to move properly. It is mainly made for entertainment purposes, such as shows or exhibitions. The bot should work in both automated and semi-automated modes, so it can move on its own or be controlled by a user.
-  
+The project is to make a Rope Walking Bot that can walk and balance on a rope. The bot should look good, have legs to move properly, and include a camera to see its movement. It is mainly for entertainment and should work in both automated and semi-automated modes.
+
 # 3.4 IDENTIFYING CONSTRAINTS
 PREPARE LIST OF DESIGN CONSTRAINTS
 |SL.NO | Constraints |
