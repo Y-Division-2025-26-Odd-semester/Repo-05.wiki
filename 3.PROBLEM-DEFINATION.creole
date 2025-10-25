@@ -46,11 +46,11 @@ Table 2: OBSERVATION FROM LITERATURY SURVEY
 PREPARE LIST OF DESIGN OBJECTIVES
 | SL.NO | Objectives  |
 |---------|----------|
-|  01     |          |
-|  02     |          |
-|   03    |          |
-|   04    |          |
-|   05    |          |
+|  01     |   The bot should be aesthetically pleasing|
+|  02     |   The bot should have legs                |
+|   03    |  The bot should be used for entertainment purpose|
+|   04    |    The bot should be both automated and semi automated|
+
 
 # Problem Definition Version 1.1:-
 Our project aim is to design a rope-walking mechanism capable of stable motion and
