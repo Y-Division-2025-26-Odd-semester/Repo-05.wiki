@@ -16,9 +16,9 @@ TABLE - 01 : QUESTION AND ANSWRS
 | 8 | What is the maximum load that the bot can carry? | The bot can carry up to 50 grams. |Constraint  |
 | 9 | What are the dimensions of the bot? | It measures about 20x10x10 cm. | Constraint|
 | 10 | How much does the bot weigh? | It weighs under 1kg. | Constraint |
-| 11 | Can the robot take its own decision? | Yes, only to follow a few particular safety measures. | Objective |
+| 11 |Is the bot aesthetically pleasing? |Yes  |Objective  |
 | 12 | what are the dimensions of the rope on which the bot can walk on?  |dimensions of the rope are 2x10 meters | Constraints |
-| 13 | What kind of motors are used? | DC geared motors with high torque are used for rope movement. |Function  |
+| 13 | Does this bot have legs?| yes | objective |
 | 14 | What safety features are included in the bot? | It stops automatically if it detects excessive tilt or rope slip. |Function  |
 | 15 | What challenges are faced in designing the bot? | Maintaining balance and grip while reducing weight is the major challenge. | Constraint |
 | 16 |How does the bot walk on the rope? |It walks by using claw like hooks or clips  | Function |
@@ -33,7 +33,7 @@ TABLE - 01 : QUESTION AND ANSWRS
 Table 2: OBSERVATION FROM LITERATURY SURVEY
 
 | Sl.No | Observation from Surveys | Requirements |
-| :----: | ------------------------ | ------------- |
+| :----:| ------------------------ | ------------- |
 | 1 | Weight of Bot | The bot should be lightweight and easy to balance on the rope. |
 | 2 | Mode of Locomotion | Should move smoothly using motorized wheel or pulley mechanism. |
 | 3 | Power Source | Should operate using a rechargeable battery. |
@@ -44,13 +44,13 @@ Table 2: OBSERVATION FROM LITERATURY SURVEY
 
 ### IDENTIFYING CLIENTS OBJECTIVES
 PREPARE LIST OF DESIGN OBJECTIVES
-| SL.NO | Objectives |
-|----------|----------|
-|  01        |         |
-|      02    |       |
-|   03       |        |
-|     04     |   |
-|      05    |         |
+| SL.NO | Objectives  |
+|---------|----------|
+|  01     |          |
+|  02     |          |
+|   03    |          |
+|   04    |          |
+|   05    |          |
 
 # Problem Definition Version 1.1:-
 Our project aim is to design a rope-walking mechanism capable of stable motion and
