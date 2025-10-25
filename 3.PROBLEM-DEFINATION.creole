@@ -59,12 +59,12 @@ The project aims to make a Rope Walking Bot that can walk and balance on a rope.
 PREPARE LIST OF DESIGN CONSTRAINTS
 |SL.NO | Constraints |
 |----------|----------|
-|     01     |  The bots speed should be maintained between 0.2-0.5 m/s        |
-|     02     |   The size of the bot should be around 2 inches tall and 4 inches in width       |
-|     03   |       The bot should run on rechargable DC battery   |
-|     04     |     The bot should weigh under 1 kg     |
-|      05    |    The size of the bot depends on the legs or grooved wheels of the bot       |
-|        06  |     The bot is designed to walk on a narrow rope     |
+|     01     |   The bot's speed should be maintained between 0.2 to 0.5 m/s     |
+|     02     |   This bot should be about 12 inches in height and width       |
+|     03   |  The bot should run on a rechargeable  DC battery |
+|     04     | The bot should be able to carry up to 50grams    |
+|      05    |    The dimensions of the rope should be around 20x10x10 mtrs        |
+|        06  |   The bot should weigh under 1kg   |
 
 # Problem Definition Version 1.2:-
 A rope walking bot is a robotic system designed to balance and move across a narrow path 
