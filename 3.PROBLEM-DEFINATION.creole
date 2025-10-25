@@ -53,9 +53,7 @@ PREPARE LIST OF DESIGN OBJECTIVES
 
 
 # Problem Definition Version 1.1:-
-Our project aim is to design a rope-walking mechanism capable of stable motion and
- balance on suspended ropes, which can later be used for inspection, monitoring, or
- entertainment.
+The project aims to make a Rope Walking Bot that can walk and balance on a rope. The bot should look attractive and have legs to move properly. It is mainly made for entertainment purposes, such as shows or exhibitions. The bot should work in both automated and semi-automated modes, so it can move on its own or be controlled by a user.
   
 # 3.4 IDENTIFYING CONSTRAINTS
 PREPARE LIST OF DESIGN CONSTRAINTS
