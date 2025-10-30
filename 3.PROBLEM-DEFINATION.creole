@@ -85,4 +85,5 @@ PREPARE LIST OF DESIGN FUNCTIONS
 # Problem Definition Version 1.3:-
 The project is to make a Rope Walking Bot that can walk on two ropes using claw-like hooks. It should move smoothly, show the distance traveled, and stop automatically if it tilts or meets obstacles. The bot is powered by a motor and can also play music for entertainment.
 
-
+Final Problem Definition:
+The problem is to make a robot that can walk and balance on a rope. The robot should be small (about 12 inches tall and less than 1 kg),made from metal and plastic, and powered by a battery. It must carry up to 500 grams, use DC motors, and be controlled by a remote or a microcontroller. The robot should walk on different rope sizes, stop if it slips, and be used for entertainment purposes.
