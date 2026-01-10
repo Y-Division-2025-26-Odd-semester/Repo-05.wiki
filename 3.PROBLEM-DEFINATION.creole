@@ -18,7 +18,7 @@ TABLE - 01 : QUESTION AND ANSWRS
 | 10 | How much does the bot weigh? | It weighs under 1kg. | Constraint |
 | 11 |Is the bot aesthetically pleasing? |Yes  |Objective  |
 | 12 | what are the dimensions of the rope on which the bot can walk on?  |dimensions of the rope are 2x10 meters | Constraints |
-| 13 | Does this bot have legs?| yes | objective |
+| 13 | Does this bot have grooved wheels ?| yes | objective |
 | 14 | What safety features are included in the bot? | It stops automatically if it detects excessive tilt or rope slip. |Function  |
 | 15 | What challenges are faced in designing the bot? | Maintaining balance and grip while reducing weight is the major challenge. | Constraint |
 | 16 |How does the bot walk on the rope? |It walks by using claw like hooks or clips  | Function |
