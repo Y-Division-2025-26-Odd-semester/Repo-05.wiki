@@ -77,10 +77,10 @@ PREPARE LIST OF DESIGN FUNCTIONS
 |    02      |      the bot should display the distance travelled     |
 |     03     |     the motor is the driving factor |
 |     04     |     the bot should move smoothly without any distractions      |
-|     05     |     the bot should stop automatically if it detects exessive tilt ,rope slip or any obstacles
-|     06     |      it walks by using claw like hooks or clips|
+|     05     |     the bot should stop automatically if it detects any obstacles |
+|     06     |      it walks by using grooved wheels |
 |     07     |      the bot walks on two ropes|
-|     08      |      the bot plays music   |
+
 
 # Problem Definition Version 1.3:-
 The project is to make a Rope Walking Bot that can walk on two ropes using claw-like hooks. It should move smoothly, show the distance traveled, and stop automatically if it tilts or meets obstacles. The bot is powered by a motor and can also play music for entertainment.
