@@ -12,20 +12,19 @@ TABLE - 01 : QUESTION AND ANSWRS
 | 4 | What is the size of this bot? | This bot is around 12 inches tall and 12 inches in width. |Constraint  |
 | 5 | What drives the machine? | The motor is the driving factor. | Function |
 | 6 |How is the movement of the bot?  | the bot moves smoothly without any distractions| Function |
-| 7 | What is the source of power supply to this bot? | The bot runs on a rechargeable DC battery. | Constraint |
+| 7 | What is the source of power supply to this bot? | The bot runs on a DC battery. | Constraint |
 | 8 | What is the maximum load that the bot can carry? | The bot can carry up to 50 grams. |Constraint  |
-| 9 | Will the bot have camera |yes   |Objective |
-| 10 | How much does the bot weigh? | It weighs under 1kg. | Constraint |
-| 11 |Is the bot aesthetically pleasing? |Yes  |Objective  |
-| 12 | what are the dimensions of the rope on which the bot can walk on?  |dimensions of the rope are 2x10 meters | Constraints |
-| 13 | Does this bot have grooved wheels ?| yes | objective |
-| 14 | What safety features are included in the bot? | It stops automatically if it detects excessive tilt or rope slip. |Function  |
-| 15 | What challenges are faced in designing the bot? | Maintaining balance and grip while reducing weight is the major challenge. | Constraint |
-| 16 |How does the bot travel on the rope? |It travels by using grooved wheels | Function |
-| 17 | Where can this bot be used? |It can be used for entertainment |objective |
-| 18 | Is the bot automated or semi automated ?|It is both automated and semi automated | Objective |
-| 19 |How many ropes does  the bot walk on? |the bot walks on 2 ropes  |function   |
-| 20 | Can the bot play music ?|Yes   | Function   |
+| 9 | How much does the bot weigh? | It weighs under 1kg. | Constraint |
+| 10 |Is the bot aesthetically pleasing? |Yes  |Objective  |
+| 11 | what are the dimensions of the rope on which the bot can walk on?  |dimensions of the rope are 2x10 meters | Constraints |
+| 12 | Does this bot have grooved wheels ?| yes | objective |
+| 13 | What safety features are included in the bot? | It stops automatically if it detects excessive tilt or rope slip. |Function  |
+| 14 | What challenges are faced in designing the bot? | Maintaining balance and grip while reducing weight is the major challenge. | Constraint |
+| 15 |How does the bot travel on the rope? |It travels by using grooved wheels | Function |
+| 16 | Where can this bot be used? |It can be used for entertainment |objective |
+| 17 | Is the bot automated or semi automated ?|It is both automated and semi automated | Objective |
+| 18 |How many ropes does  the bot walk on? |the bot walks on 2 ropes  |function   |
+| 19 | Can the bot play music ?|Yes   | Function   |
 
 
 ### 3.3 Basic Survey and Requirements
