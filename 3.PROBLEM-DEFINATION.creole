@@ -21,7 +21,7 @@ TABLE - 01 : QUESTION AND ANSWRS
 | 13 | Does this bot have grooved wheels ?| yes | objective |
 | 14 | What safety features are included in the bot? | It stops automatically if it detects excessive tilt or rope slip. |Function  |
 | 15 | What challenges are faced in designing the bot? | Maintaining balance and grip while reducing weight is the major challenge. | Constraint |
-| 16 |How does the bot walk on the rope? |It walks by using claw like hooks or clips  | Function |
+| 16 |How does the bot walk on the rope? |It walks by using grooved wheels | Function |
 | 17 | Where can this bot be used? |It can be used for entertainment |objective |
 | 18 | Is the bot automated or semi automated ?|It is both automated and semi automated | Objective |
 | 19 |How many ropes does  the bot walk on? |the bot walks on 2 ropes  |function   |
