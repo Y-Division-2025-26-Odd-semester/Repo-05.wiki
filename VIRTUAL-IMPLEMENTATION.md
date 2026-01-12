@@ -18,7 +18,8 @@
 <img width="237" height="318" alt="image" src="https://github.com/user-attachments/assets/9a548410-9dd5-491a-afeb-4a4b8d5d31cc" />
 <img width="220" height="319" alt="image" src="https://github.com/user-attachments/assets/f334034f-a982-4ecd-8303-4b0ccc56ddf1" />
 <img width="267" height="389" alt="image" src="https://github.com/user-attachments/assets/902ed7d9-4265-4069-88cb-166b7233890b" />
-<img width="1117" height="827" alt="image" src="https://github.com/user-attachments/assets/78675bca-41e0-49d1-b95b-008501cee16e" />
+<img width="358" height="373" alt="image" src="https://github.com/user-attachments/assets/19c27cd4-7655-45b6-8033-c80a972ef35b" />
+
 ## Flow Chart
 <img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/fa70aeee-7de8-488e-aae5-ce638f4df662" />
 ### Bill Of Material (BOM)
