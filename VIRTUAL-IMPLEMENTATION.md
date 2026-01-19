@@ -20,6 +20,10 @@
 <img width="267" height="389" alt="image" src="https://github.com/user-attachments/assets/902ed7d9-4265-4069-88cb-166b7233890b" />
 <img width="358" height="373" alt="image" src="https://github.com/user-attachments/assets/19c27cd4-7655-45b6-8033-c80a972ef35b" />
 
+## CIRCUIT DIAGRAM
+<img width="1263" height="572" alt="image" src="https://github.com/user-attachments/assets/cce8ad8c-7a08-49bd-b1e5-6930f7581eef" />
+
+
 ## Flow Chart
 <img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/fa70aeee-7de8-488e-aae5-ce638f4df662" />
 ### Bill Of Material (BOM)
